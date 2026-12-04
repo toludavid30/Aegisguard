@@ -8,8 +8,8 @@ broadcast/**/dry-run
 contracts/broadcast/**/run-[0-9]*.json
 contracts/out
 contracts/cache
-out
-cache
+/out
+/cache
 
 # Node / Next.js
 node_modules

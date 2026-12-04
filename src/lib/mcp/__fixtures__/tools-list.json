@@ -1,0 +1,205 @@
+[
+ {
+  "name": "trending_crypto_narratives",
+  "inputProperties": [],
+  "required": []
+ },
+ {
+  "name": "search_crypto_info",
+  "inputProperties": [
+   "id",
+   "prompt"
+  ],
+  "required": [
+   "prompt",
+   "id"
+  ]
+ },
+ {
+  "name": "get_crypto_metrics",
+  "inputProperties": [
+   "id"
+  ],
+  "required": [
+   "id"
+  ]
+ },
+ {
+  "name": "get_global_crypto_derivatives_metrics",
+  "inputProperties": [],
+  "required": []
+ },
+ {
+  "name": "search_cryptos",
+  "inputProperties": [
+   "query",
+   "limit"
+  ],
+  "required": [
+   "query"
+  ]
+ },
+ {
+  "name": "get_upcoming_macro_events",
+  "inputProperties": [],
+  "required": []
+ },
+ {
+  "name": "execute_skill",
+  "inputProperties": [
+   "unique_name",
+   "parameters"
+  ],
+  "required": [
+   "unique_name"
+  ]
+ },
+ {
+  "name": "get_crypto_quotes_latest",
+  "inputProperties": [
+   "id"
+  ],
+  "required": [
+   "id"
+  ]
+ },
+ {
+  "name": "find_skill",
+  "inputProperties": [
+   "query",
+   "top_k"
+  ],
+  "required": [
+   "query"
+  ]
+ },
+ {
+  "name": "get_crypto_latest_news",
+  "inputProperties": [
+   "limit",
+   "id"
+  ],
+  "required": [
+   "id"
+  ]
+ },
+ {
+  "name": "get_crypto_technical_analysis",
+  "inputProperties": [
+   "includeFields",
+   "id"
+  ],
+  "required": [
+   "id"
+  ]
+ },
+ {
+  "name": "get_global_metrics_latest",
+  "inputProperties": [],
+  "required": []
+ },
+ {
+  "name": "get_crypto_info",
+  "inputProperties": [
+   "id"
+  ],
+  "required": [
+   "id"
+  ]
+ },
+ {
+  "name": "get_crypto_marketcap_technical_analysis",
+  "inputProperties": [],
+  "required": []
+ },
+ {
+  "name": "btc_price_move_attribution",
+  "inputProperties": [
+   "window"
+  ],
+  "required": []
+ },
+ {
+  "name": "majors_deep_analysis",
+  "inputProperties": [
+   "cmcid",
+   "slug",
+   "symbol",
+   "convert"
+  ],
+  "required": []
+ },
+ {
+  "name": "altcoin_price_move_attribution",
+  "inputProperties": [
+   "cmcid",
+   "slug",
+   "symbol",
+   "window"
+  ],
+  "required": []
+ },
+ {
+  "name": "altcoin_deep_analysis",
+  "inputProperties": [
+   "cmcid",
+   "slug",
+   "symbol",
+   "convert"
+  ],
+  "required": []
+ },
+ {
+  "name": "crypto_upcoming_event_calendar",
+  "inputProperties": [
+   "cmcid",
+   "symbol",
+   "language"
+  ],
+  "required": []
+ },
+ {
+  "name": "daily_market_overview",
+  "inputProperties": [
+   "preview"
+  ],
+  "required": [
+   "preview"
+  ]
+ },
+ {
+  "name": "us_equity_upcoming_event_calendar",
+  "inputProperties": [
+   "symbol"
+  ],
+  "required": [
+   "symbol"
+  ]
+ },
+ {
+  "name": "perp_contract_analysis",
+  "inputProperties": [
+   "cmcid",
+   "slug",
+   "symbol",
+   "interval",
+   "timeframe",
+   "exchange_list",
+   "spot_exchange_list",
+   "liq_range",
+   "lookback_days",
+   "onchain_mode",
+   "onchain_chains"
+  ],
+  "required": []
+ },
+ {
+  "name": "btc_deep_analysis",
+  "inputProperties": [
+   "preview"
+  ],
+  "required": [
+   "preview"
+  ]
+ }
+]

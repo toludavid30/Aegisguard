@@ -1,0 +1,51 @@
+{
+ "symbol": "WETH",
+ "definitions": {
+  "traders": "Addresses whose coins have moved in the last 30 days (< 1 month).",
+  "holders": "Addresses whose coins have been untouched for more than 12 months (> 1 year).",
+  "avgTransactionFee30d": "30-day trailing average fee per transaction onchain.",
+  "cruisers": "Addresses whose coins last moved 1 \u2013 12 months ago.",
+  "whales": "Wallet addresses that each control more than 1% of the circulating crypto supply.",
+  "others": "All wallet addresses that each control 1% or less of the circulating crypto supply."
+ },
+ "addressesByHoldingValue": {
+  "usd0To1k": {
+   "count": 783259.0,
+   "percentOfAddresses": 57.92
+  },
+  "usd1kTo100k": {
+   "count": 532059.0,
+   "percentOfAddresses": 39.34
+  },
+  "usd100kPlus": {
+   "count": 37073.0,
+   "percentOfAddresses": 2.74
+  }
+ },
+ "circulatingSupplyDistribution": {
+  "whales": {
+   "volume": 28911262.08,
+   "percentOfSupply": 38.27
+  },
+  "others": {
+   "volume": 46631222.55,
+   "percentOfSupply": 61.73
+  }
+ },
+ "addressesByHoldingTime": {
+  "traders": {
+   "count": 35178.0,
+   "percentOfAddresses": 2.62
+  },
+  "cruisers": {
+   "count": 249390.0,
+   "percentOfAddresses": 18.61
+  },
+  "holders": {
+   "count": 1055868.0,
+   "percentOfAddresses": 78.77
+  }
+ },
+ "avgTransactionFee30d": {},
+ "coinMarketCapCryptoTotalHolderData": {}
+}

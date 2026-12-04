@@ -1,0 +1,11 @@
+# Reviewed false positives (task 4.1): env var NAMES inside strings or a fake test value. No real secret.
+# e2e/judge-path.spec.ts:13
+2de447432e794638c426b707dc3d7390fb68ee97:e2e/judge-path.spec.ts:generic-api-key:13
+# src/lib/radar/policyForm.ts:32
+ebcdd78529e44c8ea0eae9c3b69f551b02de8ec7:src/lib/radar/policyForm.ts:generic-api-key:32
+# scripts/integration-lib.test.ts:19
+e3c3495cbe4d10219c4aa38c795c615ddcc423be:scripts/integration-lib.test.ts:generic-api-key:19
+# src/lib/x402/wiring.ts:51
+9a04ad21c9c363f4fd3d624a5499755124be2dec:src/lib/x402/wiring.ts:generic-api-key:51
+# agents_files/tasks.md:303
+5b3b04f689d85b5272c06060d4ab179442b635f7:agents_files/tasks.md:generic-api-key:303

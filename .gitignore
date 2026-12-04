@@ -1,0 +1,29 @@
+# Environment (never commit secrets)
+.env*
+!.env.example
+
+# Foundry
+broadcast/**/dry-run
+# Keep only run-latest.json; timestamped duplicates are noise
+contracts/broadcast/**/run-[0-9]*.json
+contracts/out
+contracts/cache
+out
+cache
+
+# Node / Next.js
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+coverage
+
+# Arc Studio runtime artifacts
+traces.jsonl
+console.jsonl
+.circle
+recovery_file*
+
+# Playwright
+e2e/.results/
+playwright-report/

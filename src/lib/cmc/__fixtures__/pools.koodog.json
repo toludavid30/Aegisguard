@@ -1,0 +1,88 @@
+{
+ "data": [
+  {
+   "addr": "0x154bb5dc0555f4ba2072fea7182756a03df6ab7f",
+   "v24": "1214.36721039753168397",
+   "pubAt": "1758820817000",
+   "t0": {
+    "addr": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+    "n": "USD Coin",
+    "sym": "USDC",
+    "liq": "3867.458056",
+    "liqUsd": "3866.741596733778389956"
+   },
+   "t1": {
+    "addr": "0x959cab61a105607a344af2ae1f5621b8bd9b2e30",
+    "n": "KOODOG Token",
+    "sym": "KOODOG",
+    "liq": "75721.513015310032858172",
+    "liqUsd": "3407.243517562792302922"
+   },
+   "bidx": 1,
+   "exid": 10023,
+   "exn": "Aerodrome SlipStream",
+   "liqUsd": "7273.985114296570692877",
+   "fa": "0x5e7bb104d84c7cb9b682aac2f3d509f5f406809a",
+   "top": true,
+   "mi": false
+  },
+  {
+   "addr": "0x6133911afaab56d7030a92ed6390ea2c8f4052001e23eb4f765cfbdced366498",
+   "pubAt": "1773368003000",
+   "t0": {
+    "addr": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+    "n": "USD Coin",
+    "sym": "USDC",
+    "liq": "4.174531",
+    "liqUsd": "4.17456221132836633"
+   },
+   "t1": {
+    "addr": "0x959cab61a105607a344af2ae1f5621b8bd9b2e30",
+    "n": "KOODOG Token",
+    "sym": "KOODOG",
+    "liq": "500.785023753223873288",
+    "liqUsd": "0"
+   },
+   "bidx": 1,
+   "exid": 11951,
+   "exn": "Uniswap v4 (Base)",
+   "liqUsd": "4.17456221132836633",
+   "fa": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+   "mi": false
+  },
+  {
+   "addr": "0x52e7b92963e5941bd0d4ef2cf8831a63aad94b9e73a68f5c8ddb4f4cebcf6a70",
+   "pubAt": "1783740687000",
+   "t0": {
+    "addr": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+    "n": "USD Coin",
+    "sym": "USDC",
+    "liq": "2.926162",
+    "liqUsd": "2.925675394477964752"
+   },
+   "t1": {
+    "addr": "0x959cab61a105607a344af2ae1f5621b8bd9b2e30",
+    "n": "KOODOG Token",
+    "sym": "KOODOG",
+    "liq": "125.489093259684833475",
+    "liqUsd": "0"
+   },
+   "bidx": 1,
+   "exid": 11951,
+   "exn": "Uniswap v4 (Base)",
+   "liqUsd": "2.925675394477964752",
+   "fa": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+   "mi": false
+  }
+ ],
+ "status": {
+  "timestamp": "2026-11-28T07:23:09.340Z",
+  "error_code": "0",
+  "error_message": "",
+  "elapsed": 202,
+  "credit_count": 1
+ }
+}

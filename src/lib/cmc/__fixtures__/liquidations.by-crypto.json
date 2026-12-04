@@ -1,0 +1,84 @@
+{
+ "data": {
+  "cryptocurrencies": [
+   {
+    "name": "Bitcoin",
+    "symbol": "BTC",
+    "slug": "bitcoin",
+    "quotes": [
+     {
+      "symbol": "USD",
+      "crypto_id": 2781,
+      "total_liquidations_1h": 11042196.806364,
+      "long_liquidations_1h": 10382232.563954,
+      "short_liquidations_1h": 659964.24241,
+      "total_liquidations_4h": 14427079.496684,
+      "long_liquidations_4h": 13673855.224944,
+      "short_liquidations_4h": 753224.27174,
+      "total_liquidations_24h": 151570113.71423486,
+      "long_liquidations_24h": 120758082.36415273,
+      "short_liquidations_24h": 30812031.35008214,
+      "last_updated": "2026-11-28T07:18:00.000Z"
+     }
+    ],
+    "crypto_id": 1,
+    "cmc_rank": 1
+   },
+   {
+    "name": "Ethereum",
+    "symbol": "ETH",
+    "slug": "ethereum",
+    "quotes": [
+     {
+      "symbol": "USD",
+      "crypto_id": 2781,
+      "total_liquidations_1h": 7057476.828804,
+      "long_liquidations_1h": 6409879.9283839995,
+      "short_liquidations_1h": 647596.90042,
+      "total_liquidations_4h": 12396505.981934,
+      "long_liquidations_4h": 11506685.616584,
+      "short_liquidations_4h": 889820.36535,
+      "total_liquidations_24h": 102177000.34314694,
+      "long_liquidations_24h": 86584723.13594894,
+      "short_liquidations_24h": 15592277.207198,
+      "last_updated": "2026-11-28T07:18:00.000Z"
+     }
+    ],
+    "crypto_id": 1027,
+    "cmc_rank": 2
+   },
+   {
+    "name": "Solana",
+    "symbol": "SOL",
+    "slug": "solana",
+    "quotes": [
+     {
+      "symbol": "USD",
+      "crypto_id": 2781,
+      "total_liquidations_1h": 701647.819016,
+      "long_liquidations_1h": 655133.926416,
+      "short_liquidations_1h": 46513.8926,
+      "total_liquidations_4h": 885668.928261,
+      "long_liquidations_4h": 829424.313351,
+      "short_liquidations_4h": 56244.61491,
+      "total_liquidations_24h": 10023255.9821,
+      "long_liquidations_24h": 7086600.515892001,
+      "short_liquidations_24h": 2936655.466208,
+      "last_updated": "2026-11-28T07:18:00.000Z"
+     }
+    ],
+    "crypto_id": 5426,
+    "cmc_rank": 7
+   }
+  ],
+  "total_size": 3,
+  "has_more": false
+ },
+ "status": {
+  "timestamp": "2026-11-28T07:18:16.950Z",
+  "error_code": "0",
+  "error_message": "",
+  "elapsed": 3,
+  "credit_count": 1
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "data": [
+  {
+   "platformName": "Base",
+   "platformId": 199,
+   "tokenContractAddress": "0x532f27101965dd16442E59d40670FaF5eBB142E4",
+   "securityLevel": "unknown",
+   "categoryLevel": "unknown",
+   "securityItems": [],
+   "evmDisplay": {
+    "honeypotStatus": "Unknown",
+    "unverifiedContractStatus": "Unknown",
+    "rugPullStatus": "Unknown",
+    "fakeTokenStatus": "Unknown"
+   },
+   "exist": false,
+   "tags": []
+  }
+ ],
+ "status": {
+  "timestamp": "2026-11-28T07:22:59.092Z",
+  "error_code": "0",
+  "error_message": "",
+  "elapsed": 30,
+  "credit_count": 1
+ }
+}

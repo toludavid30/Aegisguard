@@ -1,0 +1,39 @@
+{
+ "data": {
+  "holders": [
+   {
+    "blockHeight": "26818080",
+    "firstActiveTime": "1708757401",
+    "price": "0.003025723643855065577898174007968189",
+    "walletAddress": "0x46f64bec31eaf281176f9bb5899107a80e932b45",
+    "tokenAddress": "0x532f27101965dd16442e59d40670faf5ebb142e4",
+    "platformId": 199,
+    "percent": "0.0001990700",
+    "balance": "19907.033008697165303859000000000000000000",
+    "totalSupply": "9999997544.340006294456944163",
+    "publicName": "Brett: Deployer",
+    "tags": "{\"tag_dev\":1}",
+    "addressExplorerUrl": "https://basescan.org/address/%s",
+    "symbol": "-",
+    "nativeBalance": "1.679535250985643600",
+    "fundingSource": "0xfd92f4e91d54b9ef91cc3f97c011a6af0c2a7eda",
+    "fundingTime": "1708721171",
+    "spotOpenTs": "1735460805",
+    "spotClearanceTs": "0",
+    "tokenLogo": "https://s2.coinmarketcap.com/static/img/coins/64x64/29743.png",
+    "tokenSymbol": "BRETT",
+    "platformCryptoId": 27716,
+    "dexerPlatformName": "Base",
+    "memePumpInnerFlag": 0,
+    "stableCoinFlag": 0
+   }
+  ]
+ },
+ "status": {
+  "timestamp": "2026-11-28T07:22:55.981Z",
+  "error_code": "0",
+  "error_message": "",
+  "elapsed": 305,
+  "credit_count": 1
+ }
+}

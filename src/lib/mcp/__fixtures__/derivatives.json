@@ -1,0 +1,108 @@
+{
+ "totalOpenInterest": {
+  "current": "301.71 B",
+  "percentage_change_24h": "+10.24%",
+  "percentage_change_7d": "+7.05%",
+  "percentage_change_14d": "-1.16%",
+  "percentage_change_30d": "+6.11%"
+ },
+ "totalVolume": {
+  "total_usd_24h": "817.21 B",
+  "pct_change_prev_24h_vs_prior_24h": "+49.62%",
+  "pct_change_prev_7d_vs_prior_7d": "-19.92%",
+  "pct_change_prev_14d_vs_prior_14d": "-4.97%",
+  "pct_change_prev_30d_vs_prior_30d": "+4.55%"
+ },
+ "futures": {
+  "volume": {
+   "total_usd_24h": "383.92 M",
+   "pct_change_prev_24h_vs_prior_24h": "+24.3%",
+   "pct_change_prev_7d_vs_prior_7d": "-20.03%",
+   "pct_change_prev_14d_vs_prior_14d": "-32.33%",
+   "pct_change_prev_30d_vs_prior_30d": "+9.19%"
+  },
+  "openInterest": {
+   "current": "928.89 M",
+   "percentage_change_24h": "+4.59%",
+   "percentage_change_7d": "-4.6%",
+   "percentage_change_14d": "-10.28%",
+   "percentage_change_30d": "-20.71%"
+  }
+ },
+ "perpetuals": {
+  "volume": {
+   "total_usd_24h": "816.82 B",
+   "pct_change_prev_24h_vs_prior_24h": "+49.64%",
+   "pct_change_prev_7d_vs_prior_7d": "-19.92%",
+   "pct_change_prev_14d_vs_prior_14d": "-4.95%",
+   "pct_change_prev_30d_vs_prior_30d": "+4.55%"
+  },
+  "openInterest": {
+   "current": "300.78 B",
+   "percentage_change_24h": "+10.25%",
+   "percentage_change_7d": "+7.09%",
+   "percentage_change_14d": "-1.12%",
+   "percentage_change_30d": "+6.22%"
+  }
+ },
+ "fundingRate": {
+  "current": "0.0070223",
+  "percentage_change_24h": "+94.73%",
+  "percentage_change_7d": "+272.07%",
+  "percentage_change_14d": "-4404.54%",
+  "percentage_change_30d": "+40.7%"
+ },
+ "btc_liquidations": {
+  "definitions": {
+   "short": "Total USD value of short positions that were forcibly closed",
+   "total": "Total USD value of forced BTC position closures",
+   "long": "Total USD value of long positions that were forcibly closed",
+   "pct_change_prev_x_vs_prior_x": "Percent change in the metric between the most-recent <period> window and the <period> window immediately before it."
+  },
+  "total_usd_1h": {
+   "total": "0",
+   "long": "0",
+   "short": "0"
+  },
+  "total_usd_4h": {
+   "total": "20.84 M",
+   "long": "425,140.12",
+   "short": "20.41 M"
+  },
+  "total_usd_12h": {
+   "total": "62.19 M",
+   "long": "5.27 M",
+   "short": "56.91 M"
+  },
+  "total_usd_24h": {
+   "total": "140.76 M",
+   "long": "65.06 M",
+   "short": "75.7 M"
+  },
+  "pct_change_prev_4h_vs_prior_4h": {
+   "total": "+345.71%",
+   "long": "-68.26%",
+   "short": "+511.93%"
+  },
+  "pct_change_prev_12h_vs_prior_12h": {
+   "total": "-20.85%",
+   "long": "-91.18%",
+   "short": "+202.92%"
+  },
+  "pct_change_prev_24h_vs_prior_24h": {
+   "total": "-4.1%",
+   "long": "+42.03%",
+   "short": "-25.03%"
+  },
+  "pct_change_prev_7d_vs_prior_7d": {
+   "total": "-61.56%",
+   "long": "-69.74%",
+   "short": "-44.61%"
+  },
+  "pct_change_prev_30d_vs_prior_30d": {
+   "total": "+138.65%",
+   "long": "+133.73%",
+   "short": "+151.07%"
+  }
+ }
+}

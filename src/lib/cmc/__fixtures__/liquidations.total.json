@@ -1,0 +1,27 @@
+{
+ "data": {
+  "quotes": [
+   {
+    "symbol": "USD",
+    "crypto_id": 2781,
+    "total_liquidations_1h": 22778165.309220135,
+    "long_liquidations_1h": 19502101.64611198,
+    "short_liquidations_1h": 3276063.6631081556,
+    "total_liquidations_4h": 56097882.9383545,
+    "long_liquidations_4h": 50104411.21136536,
+    "short_liquidations_4h": 5993471.726989143,
+    "total_liquidations_24h": 404109947.5720592,
+    "long_liquidations_24h": 315498167.30191934,
+    "short_liquidations_24h": 88611780.27013992,
+    "last_updated": "2026-11-28T07:16:00.000Z"
+   }
+  ]
+ },
+ "status": {
+  "timestamp": "2026-11-28T07:18:16.869Z",
+  "error_code": "0",
+  "error_message": "",
+  "elapsed": 4,
+  "credit_count": 1
+ }
+}

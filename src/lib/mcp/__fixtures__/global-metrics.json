@@ -1,0 +1,303 @@
+{
+ "last_updated": "1 December 2026 12:00 AM UTC+0",
+ "market_size": {
+  "definition": "Market size captures the aggregate USD value of the entire crypto asset class, providing a top-down gauge of how large or small the market is relative to history or to other cryptos or asset classes.",
+  "total_crypto_market_cap_usd": {
+   "current": "2.09 T",
+   "percent_change": {
+    "24h": "+2.13%",
+    "7d": "-0.03%",
+    "30d": "-19.6%"
+   },
+   "yearly": {
+    "max": {
+     "value": "3.28 T",
+     "timestamp": "15 January 2026 12:00 AM UTC+0"
+    },
+    "min": {
+     "value": "2.02 T",
+     "timestamp": "21 November 2026 12:00 AM UTC+0"
+    }
+   }
+  }
+ },
+ "liquidity": {
+  "definition": "Liquidity metrics track how much value changes hands\u2014across spot markets and derivatives\u2014within 24 h, signalling market depth, conviction, and the ease of entering or exiting positions.",
+  "volume24h": {
+   "total": {
+    "current": "804.45 B",
+    "percent_change": {
+     "24h": "+100.85%",
+     "7d": "+31.06%",
+     "30d": "+119.53%"
+    }
+   },
+   "spot": {
+    "current": "76.74 B",
+    "percent_change": {
+     "24h": "+47.6%",
+     "7d": "-22.26%",
+     "30d": "+94.66%"
+    }
+   },
+   "derivatives": {
+    "total": {
+     "current": "727.71 B",
+     "percent_change": {
+      "24h": "+108.8%",
+      "7d": "+41.27%",
+      "30d": "+122.52%"
+     }
+    },
+    "futures": {
+     "current": "360.56 M",
+     "percent_change": {
+      "24h": "+57.01%",
+      "7d": "+36.06%",
+      "30d": "+51.25%"
+     }
+    },
+    "perpetuals": {
+     "current": "727.35 B",
+     "percent_change": {
+      "24h": "+108.83%",
+      "7d": "+41.27%",
+      "30d": "+122.58%"
+     }
+    }
+   },
+   "spot_vs_perp_ratio": "0.11"
+  }
+ },
+ "sentiment": {
+  "fear_greed": {
+   "definition": "The CMC Fear & Greed Index distills overall crypto-market sentiment into a single 0-100 score that traders can read contrarily\u2014treating high, greed-driven readings (overvalued) as cues to trim or hedge, low, fear-driven readings (undervalued) as potential bargain zones.",
+   "current": {
+    "value": "Extreme fear",
+    "index": 12
+   },
+   "history": {
+    "yesterday": {
+     "value": "Extreme fear",
+     "index": 10
+    },
+    "last_week": {
+     "value": "Extreme fear",
+     "index": 9
+    },
+    "last_month": {
+     "value": "Fear",
+     "index": 36
+    }
+   },
+   "yearly": {
+    "max": {
+     "value": "Extreme greed",
+     "index": 82,
+     "timestamp": "27 August 2026 12:00 AM UTC+0"
+    },
+    "min": {
+     "value": "Extreme fear",
+     "index": 5,
+     "timestamp": "6 February 2026 12:00 AM UTC+0"
+    }
+   }
+  }
+ },
+ "rotation": {
+  "altcoin_season": {
+   "definition": "The CMC Altcoin Season Index is a real-time sentiment gauge of crypto\u2019s typical rotation\u2014Bitcoin rallies and dominance rise, Ethereum heats up on dApp buzz, narratives catch fire, then capital floods into smaller alts\u2014so a rising score signals the shift toward higher-beta altcoins, while a falling score warns funds are moving back to Bitcoin or cash.",
+   "current": {
+    "value": "",
+    "index": 57
+   },
+   "percent_change": {
+    "24h": "-5%",
+    "7d": "+5.56%",
+    "30d": "+21.28%"
+   },
+   "history": {
+    "yesterday": {
+     "value": "",
+     "index": 60
+    },
+    "last_week": {
+     "value": "",
+     "index": 54
+    },
+    "last_month": {
+     "value": "",
+     "index": 47
+    }
+   },
+   "yearly": {
+    "max": {
+     "value": "",
+     "index": 64,
+     "timestamp": "27 September 2026 12:00 AM UTC+0"
+    },
+    "min": {
+     "value": "Bitcoin Season",
+     "index": 14,
+     "timestamp": "19 December 2025 12:00 AM UTC+0"
+    }
+   }
+  }
+ },
+ "dominance": {
+  "definition": "Bitcoin dominance\u2014BTC\u2019s share of total crypto value\u2014condenses sentiment, maturity, and diversification cues: rising dominance favors a defensive tilt into Bitcoin, while falling dominance signals a risk-on swing toward altcoins.",
+  "btc": {
+   "current": "+58.73%",
+   "yearly": {
+    "max": {
+     "value": "+60.6%",
+     "timestamp": "12 November 2026 12:00 AM UTC+0"
+    },
+    "min": {
+     "value": "+57.34%",
+     "timestamp": "4 June 2026 12:00 AM UTC+0"
+    }
+   },
+   "history": {
+    "yesterday": "+58.7%",
+    "last_week": "+58.85%",
+    "last_month": "+59.84%"
+   }
+  },
+  "eth": {
+   "current": "+9.97%",
+   "yearly": {
+    "max": {
+     "value": "+12.77%",
+     "timestamp": "11 December 2025 12:00 AM UTC+0"
+    },
+    "min": {
+     "value": "+9.04%",
+     "timestamp": "7 June 2026 12:00 AM UTC+0"
+    }
+   },
+   "history": {
+    "yesterday": "+9.85%",
+    "last_week": "+9.98%",
+    "last_month": "+10.58%"
+   }
+  },
+  "others": {
+   "current": "+31.3%",
+   "yearly": {
+    "max": {
+     "value": "+33.04%",
+     "timestamp": "1 July 2026 12:00 AM UTC+0"
+    },
+    "min": {
+     "value": "+28.54%",
+     "timestamp": "16 January 2026 12:00 AM UTC+0"
+    }
+   },
+   "history": {
+    "yesterday": "+31.45%",
+    "last_week": "+31.17%",
+    "last_month": "+29.58%"
+   }
+  }
+ },
+ "leverage": {
+  "definition": "Leverage fields measure borrowed-risk exposure via derivatives open interest, funding rates, and liquidations, revealing how much speculative fuel\u2014or squeeze risk\u2014is in the system.",
+  "open_interest": {
+   "total": {
+    "current": "304 B",
+    "percent_change": {
+     "24h": "+8.02%",
+     "7d": "+0.68%",
+     "30d": "+7.01%"
+    },
+    "yearly": {
+     "max": {
+      "value": "877.11 B",
+      "timestamp": "6 January 2026 12:00 AM UTC+0"
+     },
+     "min": {
+      "value": "252.92 B",
+      "timestamp": "29 November 2026 12:00 AM UTC+0"
+     }
+    }
+   },
+   "perpetuals": {
+    "current": "303.07 B",
+    "percent_change": {
+     "24h": "+8.03%",
+     "7d": "+0.7%",
+     "30d": "+7.12%"
+    },
+    "yearly": {
+     "max": {
+      "value": "846.21 B",
+      "timestamp": "16 December 2025 12:00 AM UTC+0"
+     },
+     "min": {
+      "value": "951.83 M",
+      "timestamp": "26 November 2026 12:00 AM UTC+0"
+     }
+    }
+   },
+   "futures": {
+    "current": "929.73 M",
+    "percent_change": {
+     "24h": "+4.69%",
+     "7d": "-5.59%",
+     "30d": "-19.33%"
+    },
+    "yearly": {
+     "max": {
+      "value": "873.99 B",
+      "timestamp": "6 January 2026 12:00 AM UTC+0"
+     },
+     "min": {
+      "value": "882.83 M",
+      "timestamp": "29 November 2026 12:00 AM UTC+0"
+     }
+    }
+   }
+  },
+  "funding_rate": {
+   "average": {
+    "current": "+0.0060149%",
+    "percent_change": {
+     "24h": "+36.38%",
+     "7d": "+277.98%",
+     "30d": "+189.7%"
+    }
+   },
+   "top_alts_minus_btc_spread_current": "-0.000018647"
+  },
+  "liquidations": {
+   "btc": {
+    "total_usd24h": "140.76 M",
+    "total_usd7d": "936.47 M",
+    "total_usd30d": "7.11 B",
+    "percent_change24h": "-4.1%"
+   }
+  }
+ },
+ "trad_fi_flows": {
+  "definition": "TradFi flows capture capital moving into or out of regulated exchange-traded products\u2014such as U.S. spot-BTC ETFs\u2014acting as a proxy for institutional demand.",
+  "etf_aum": {
+   "btc": {
+    "current": "79.68 B",
+    "history": {
+     "yesterday": "79.9 B",
+     "last_week": "80.77 B",
+     "last_month": "102.75 B"
+    }
+   },
+   "eth": {
+    "current": "14.49 B",
+    "history": {
+     "yesterday": "14.49 B",
+     "last_week": "14.49 B",
+     "last_month": "14.56 B"
+    }
+   }
+  }
+ }
+}

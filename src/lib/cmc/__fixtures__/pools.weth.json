@@ -1,0 +1,94 @@
+{
+ "data": [
+  {
+   "addr": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+   "v24": "68562459.02680770621148481",
+   "pubAt": "1782315419000",
+   "t0": {
+    "addr": "0x4200000000000000000000000000000000000006",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+    "n": "Wrapped Ether",
+    "sym": "WETH",
+    "liq": "43998.308706927037972075",
+    "liqUsd": "72805719.672380838661411209"
+   },
+   "t1": {
+    "addr": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+    "n": "USD Coin",
+    "sym": "USDC",
+    "liq": "21784695.543644",
+    "liqUsd": "21781801.124857937435463684"
+   },
+   "bidx": 0,
+   "exid": 7791,
+   "exn": "Uniswap v3 (Base)",
+   "liqUsd": "94587520.797238776096874892",
+   "fa": "0x33128a8fc17869897dce68ed026d694621f6fdfd",
+   "top": true,
+   "mi": false
+  },
+  {
+   "addr": "0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+   "v24": "51607885.455550776063337842",
+   "pubAt": "1726241063000",
+   "t0": {
+    "addr": "0x4200000000000000000000000000000000000006",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+    "n": "Wrapped Ether",
+    "sym": "WETH",
+    "liq": "14588.091206864883580187",
+    "liqUsd": "24124416.358559074446124967"
+   },
+   "t1": {
+    "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+    "n": "Coinbase Wrapped BTC",
+    "sym": "cbBTC",
+    "liq": "64.41399457",
+    "liqUsd": "3845237.752424361907061387"
+   },
+   "bidx": 1,
+   "exid": 7791,
+   "exn": "Uniswap v3 (Base)",
+   "liqUsd": "27969654.110983436353186353",
+   "fa": "0x33128a8fc17869897dce68ed026d694621f6fdfd",
+   "top": true,
+   "mi": false
+  },
+  {
+   "addr": "0xcfc7dc24e9d302976f0b1efb90a4d9b22b54b2a5",
+   "v24": "1017335.820934922360299387",
+   "t0": {
+    "addr": "0x4200000000000000000000000000000000000006",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+    "n": "Wrapped Ether",
+    "sym": "WETH",
+    "liq": "2355.454980627777806623",
+    "liqUsd": "3896264.095158917939786569"
+   },
+   "t1": {
+    "addr": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/35509.png",
+    "n": "Venice Token",
+    "sym": "VVV",
+    "liq": "148003.633905950918780613",
+    "liqUsd": "3907415.087852098478056634"
+   },
+   "bidx": 1,
+   "exid": 35111,
+   "exn": "Aerodrom (Volatile Pool)",
+   "liqUsd": "7803679.183011016417843203",
+   "fa": "0x8e6a9fcd1d638cc760ffba397605fe3355de76d2",
+   "top": true,
+   "mi": false
+  }
+ ],
+ "status": {
+  "timestamp": "2026-11-28T07:23:17.637Z",
+  "error_code": "0",
+  "error_message": "",
+  "elapsed": 193,
+  "credit_count": 1
+ }
+}

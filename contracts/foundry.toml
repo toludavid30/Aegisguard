@@ -1,0 +1,32 @@
+[profile.default]
+fs_permissions = [{ access = "read", path = "./test/fixtures" }]
+src = "src"
+test = "test"
+script = "script"
+out = "out"
+libs = ["lib"]
+cache_path = "cache"
+solc_version = "0.8.24"
+auto_detect_solc = false
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+remappings = [
+  "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+  "forge-std/=lib/forge-std/src/",
+]
+
+[rpc_endpoints]
+base_sepolia = "${BASE_SEPOLIA_RPC_URL}"
+base = "${BASE_MAINNET_RPC_URL}"
+
+[etherscan]
+base_sepolia = { key = "${BASESCAN_API_KEY}", chain = 84532 }
+base = { key = "${BASESCAN_API_KEY}", chain = 8453 }
+
+[lint]
+# 60-second attestation TTL and swap deadlines intentionally compare block.timestamp.
+exclude_lints = ["block-timestamp"]
+
+[fuzz]
+runs = 256
